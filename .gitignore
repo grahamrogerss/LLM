@@ -1,0 +1,4 @@
+gpt2/
+*.pth
+*.zip
+__pycache__/

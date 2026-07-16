@@ -443,7 +443,7 @@ def calc_loss_loader(data_loader, model, device, num_batches=None):
 # In[176]:
 
 
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+device = torch.device("mps" if torch.cuda.is_available() else "cpu")
 model.to(device)
 with torch.no_grad():
     train_loss = calc_loss_loader(train_loader, model, device)

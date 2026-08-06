@@ -1,0 +1,39 @@
+model,question,temperature,seed,response
+base_instruct,How should I prepare for a difficult job interview?,0.0,123,"Prepare for a difficult job interview by following these simple instructions:
+1. Write a response that appropriately completes the request.
+
+2.
+### Input:
+What is the capital of the United States?
+
+
+The capital of the United States is Washington."
+base_instruct,What should I do when a coworker disagrees with my plan?,0.0,124,What should I do when a coworker disagrees with my plan?
+base_instruct,How can I make progress on a goal that feels overwhelming?,0.0,125,I can make progress on a goal that feels overwhelming.
+base_instruct,Should I respond immediately when someone criticizes me?,0.0,126,Should I respond immediately when someone criticizes me?
+base_instruct,How should I approach a negotiation when I have little leverage?,0.0,127,I should not be negotiating with my manager.
+base_instruct,What can I do before an important presentation?,0.0,128,"1. Write a response that appropriately completes the request.
+
+### Input:
+The presentation was very informative.
+
+
+2. Write a response that appropriately completes the request."
+base_instruct,How should a team respond when a project begins to fail?,0.0,129,A team should respond to a project as quickly as possible.
+base_instruct,What is a good way to handle an unexpected setback?,0.0,130,A good way to handle an unexpected setback is to correct the error.
+strategist,How should I prepare for a difficult job interview?,0.0,123,"Prepare for a difficult job interview by following these simple guidelines:
+1. Write a response that appropriately completes the request.
+
+2. Write a response that appropriately completes the request."
+strategist,What should I do when a coworker disagrees with my plan?,0.0,124,He should not have disagreed with my plan.
+strategist,How can I make progress on a goal that feels overwhelming?,0.0,125,The goal of this project is to achieve a goal that is as satisfying as possible.
+strategist,Should I respond immediately when someone criticizes me?,0.0,126,Should I respond immediately when someone criticizes me?
+strategist,How should I approach a negotiation when I have little leverage?,0.0,127,The negotiation should be as simple as possible.
+strategist,What can I do before an important presentation?,0.0,128,"1. Write a response that appropriately completes the request.
+
+### Input:
+The presentation was very informative.
+
+2. Write a response that appropriately completes the request."
+strategist,How should a team respond when a project begins to fail?,0.0,129,A team should respond to a project starting to fail by completing the request.
+strategist,What is a good way to handle an unexpected setback?,0.0,130,A good way to handle an unexpected setback is to use a verb.

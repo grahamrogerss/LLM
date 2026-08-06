@@ -1,4 +1,24 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+Untitled*.ipynb
+
+# Downloaded model assets and large checkpoints
 gpt2/
 *.pth
 *.zip
-__pycache__/
+checkpoints/
+
+# Reproducible corpora and full experiment outputs
+data/raw/
+data/prepared/
+results/

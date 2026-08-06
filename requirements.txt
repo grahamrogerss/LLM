@@ -1,0 +1,7 @@
+torch==2.4.0
+tiktoken==0.7.0
+numpy==1.26.4
+matplotlib==3.11.0
+tensorflow==2.21.0
+requests==2.34.2
+tqdm==4.68.4
